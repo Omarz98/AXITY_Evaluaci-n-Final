@@ -61,4 +61,12 @@ public class Devolucion {
             fechaCreacion = OffsetDateTime.now();
         }
     }
+
+    @Builder.Default
+    @Column(
+            name = "condicion_recepcion",
+            nullable = false,
+            length = 500
+    )
+    private String condicionRecepcion = "Sin registro histórico";
 }

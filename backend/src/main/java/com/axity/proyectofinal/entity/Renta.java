@@ -76,4 +76,12 @@ public class Renta {
             fechaCreacion = OffsetDateTime.now();
         }
     }
+
+    @Builder.Default
+    @Column(
+            name = "condicion_entrega",
+            nullable = false,
+            length = 500
+    )
+    private String condicionEntrega = "Sin registro histórico";
 }

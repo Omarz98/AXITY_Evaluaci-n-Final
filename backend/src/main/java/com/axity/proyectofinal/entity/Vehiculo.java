@@ -66,4 +66,12 @@ public class Vehiculo {
             fechaCreacion = OffsetDateTime.now();
         }
     }
+
+    @Builder.Default
+    @Column(
+            name = "condicion_actual",
+            nullable = false,
+            length = 500
+    )
+    private String condicionActual = "Pendiente de inspección";
 }
